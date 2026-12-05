@@ -1,0 +1,213 @@
+{
+  "updated": "2026-12-05T03:47:57.876Z",
+  "builds": [
+    {
+      "flavor": "prod",
+      "version": "1.0.0",
+      "build": 33,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-prod-1.0.0-b33-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-prod-1.0.0-b33-arm64-v8a.apk.enc",
+      "size": 68406251,
+      "commit": "14dce76",
+      "branch": "testmaster",
+      "date": "2026-12-05T03:47:57.876Z",
+      "notes": [
+        "App is now called Maitra Wellness, with the new green Maitra Wellness logo as its icon (the notification icon too).",
+        "Sign in: under the button, links to the Privacy Policy and Terms & Conditions. If the hospital hasn't set them yet, a message says the link isn't available.",
+        "Send SOS: tapping Send SOS first opens a popup to choose the doctor (the patient's attending doctors). Right after picking, a box says \"You are about to send SOS to {doctor} from {nurse}\" with Cancel and Continue. Continue opens the SOS sheet with that doctor (Change picks another), and the sheet's Send SOS button sends straight away. If the doctor can't get it (for example, not logged in to the app), the sheet says so. A quick double tap can't close the box.",
+        "Doctor's SOS alert: the Decline button is now Cancel. After the doctor confirms, the app tells the server (POST /sos/{uuid}/decline) and the server notifies the nurse. If the server can't be reached, the doctor sees the error and the SOS keeps ringing.",
+        "Patients: two tabs. Doctors see My Patient and Critical; nurses see Admitted (their own patients) and Critical.",
+        "Chat: each file can be up to 8 MB (was 12 MB). Bigger files are refused by name.",
+        "Android: screenshots and screen recording are allowed again in every build, the live (prod) app included.",
+        "Download page: after you enter the team password, a QR code appears. Scan it with another phone to download this build without typing the password.",
+        "Patient profile: a new Medication section under Records with a Prescription details card.",
+        "Prescriptions: see the days that have medicines, newest first. Use the calendar button to show only a date range.",
+        "Prescriptions: tap a day to see its medicines with the dose pattern (for example 1-0-0-1), how many doses were given, and the status.",
+        "Prescriptions: tap a medicine to see every detail, including each dose the nurse charted. Read-only.",
+        "Prescriptions appear once the hospital has entered them; until then the card says nothing is recorded yet."
+      ]
+    },
+    {
+      "flavor": "staging",
+      "version": "1.0.0",
+      "build": 33,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-staging-1.0.0-b33-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-staging-1.0.0-b33-arm64-v8a.apk.enc",
+      "size": 68406271,
+      "commit": "14dce76",
+      "branch": "testmaster",
+      "date": "2026-12-05T03:47:57.876Z",
+      "notes": [
+        "App is now called Maitra Wellness, with the new green Maitra Wellness logo as its icon (the notification icon too).",
+        "Sign in: under the button, links to the Privacy Policy and Terms & Conditions. If the hospital hasn't set them yet, a message says the link isn't available.",
+        "Send SOS: tapping Send SOS first opens a popup to choose the doctor (the patient's attending doctors). Right after picking, a box says \"You are about to send SOS to {doctor} from {nurse}\" with Cancel and Continue. Continue opens the SOS sheet with that doctor (Change picks another), and the sheet's Send SOS button sends straight away. If the doctor can't get it (for example, not logged in to the app), the sheet says so. A quick double tap can't close the box.",
+        "Doctor's SOS alert: the Decline button is now Cancel. After the doctor confirms, the app tells the server (POST /sos/{uuid}/decline) and the server notifies the nurse. If the server can't be reached, the doctor sees the error and the SOS keeps ringing.",
+        "Patients: two tabs. Doctors see My Patient and Critical; nurses see Admitted (their own patients) and Critical.",
+        "Chat: each file can be up to 8 MB (was 12 MB). Bigger files are refused by name.",
+        "Android: screenshots and screen recording are allowed again in every build, the live (prod) app included.",
+        "Download page: after you enter the team password, a QR code appears. Scan it with another phone to download this build without typing the password.",
+        "Patient profile: a new Medication section under Records with a Prescription details card.",
+        "Prescriptions: see the days that have medicines, newest first. Use the calendar button to show only a date range.",
+        "Prescriptions: tap a day to see its medicines with the dose pattern (for example 1-0-0-1), how many doses were given, and the status.",
+        "Prescriptions: tap a medicine to see every detail, including each dose the nurse charted. Read-only.",
+        "Prescriptions appear once the hospital has entered them; until then the card says nothing is recorded yet."
+      ]
+    },
+    {
+      "flavor": "prod",
+      "version": "1.0.0",
+      "build": 31,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-prod-1.0.0-b31-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-prod-1.0.0-b31-arm64-v8a.apk.enc",
+      "size": 68367412,
+      "commit": "11fa75d",
+      "branch": "cleanup/remove-dead-mock-code-package-imports",
+      "date": "2026-12-03T20:52:20.913Z",
+      "notes": [
+        "Download page: after you enter the team password, a QR code appears. Scan it with another phone to download this build without typing the password.",
+        "Patient profile: a new Medication section under Records with a Prescription details card.",
+        "Prescriptions: see the days that have medicines, newest first. Use the calendar button to show only a date range.",
+        "Prescriptions: tap a day to see its medicines with the dose pattern (for example 1-0-0-1), how many doses were given, and the status.",
+        "Prescriptions: tap a medicine to see every detail, including each dose the nurse charted. Read-only.",
+        "Prescriptions appear once the hospital has entered them; until then the card says nothing is recorded yet."
+      ]
+    },
+    {
+      "flavor": "staging",
+      "version": "1.0.0",
+      "build": 31,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-staging-1.0.0-b31-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-staging-1.0.0-b31-arm64-v8a.apk.enc",
+      "size": 68367436,
+      "commit": "11fa75d",
+      "branch": "cleanup/remove-dead-mock-code-package-imports",
+      "date": "2026-12-03T20:52:20.913Z",
+      "notes": [
+        "Download page: after you enter the team password, a QR code appears. Scan it with another phone to download this build without typing the password.",
+        "Patient profile: a new Medication section under Records with a Prescription details card.",
+        "Prescriptions: see the days that have medicines, newest first. Use the calendar button to show only a date range.",
+        "Prescriptions: tap a day to see its medicines with the dose pattern (for example 1-0-0-1), how many doses were given, and the status.",
+        "Prescriptions: tap a medicine to see every detail, including each dose the nurse charted. Read-only.",
+        "Prescriptions appear once the hospital has entered them; until then the card says nothing is recorded yet."
+      ]
+    },
+    {
+      "flavor": "prod",
+      "version": "1.0.0",
+      "build": 29,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-prod-1.0.0-b29-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-prod-1.0.0-b29-arm64-v8a.apk.enc",
+      "size": 68367412,
+      "commit": "3911752",
+      "branch": "cleanup/remove-dead-mock-code-package-imports",
+      "date": "2026-12-03T20:08:58.828Z",
+      "notes": [
+        "Patient profile: a new Medication section under Records with a Prescription details card.",
+        "Prescriptions: see the days that have medicines, newest first. Use the calendar button to show only a date range.",
+        "Prescriptions: tap a day to see its medicines with the dose pattern (for example 1-0-0-1), how many doses were given, and the status.",
+        "Prescriptions: tap a medicine to see every detail, including each dose the nurse charted. Read-only.",
+        "Prescriptions appear once the hospital has entered them; until then the card says nothing is recorded yet."
+      ]
+    },
+    {
+      "flavor": "staging",
+      "version": "1.0.0",
+      "build": 29,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-staging-1.0.0-b29-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-staging-1.0.0-b29-arm64-v8a.apk.enc",
+      "size": 68367436,
+      "commit": "3911752",
+      "branch": "cleanup/remove-dead-mock-code-package-imports",
+      "date": "2026-12-03T20:08:58.828Z",
+      "notes": [
+        "Patient profile: a new Medication section under Records with a Prescription details card.",
+        "Prescriptions: see the days that have medicines, newest first. Use the calendar button to show only a date range.",
+        "Prescriptions: tap a day to see its medicines with the dose pattern (for example 1-0-0-1), how many doses were given, and the status.",
+        "Prescriptions: tap a medicine to see every detail, including each dose the nurse charted. Read-only.",
+        "Prescriptions appear once the hospital has entered them; until then the card says nothing is recorded yet."
+      ]
+    },
+    {
+      "flavor": "prod",
+      "version": "1.0.0",
+      "build": 27,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-prod-1.0.0-b27-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-prod-1.0.0-b27-arm64-v8a.apk.enc",
+      "size": 68170596,
+      "commit": "71bbe3f",
+      "branch": "feature/sos-doctor-select-and-call-fixes",
+      "date": "2026-12-03T14:57:59.869Z",
+      "notes": [
+        "Send SOS: tapping Send SOS first opens a popup to choose the doctor (the patient's attending doctors). Right after picking, a box says \"You are about to send SOS to {doctor} from {nurse}\" with Cancel and Continue. Continue opens the SOS sheet with that doctor (Change picks another), and the sheet's Send SOS button sends straight away. If the doctor can't get it (for example, not logged in to the app), the sheet says so. A quick double tap can't close the box.",
+        "Doctor's SOS alert: the Decline button is now Cancel. After the doctor confirms, the app tells the server (POST /sos/{uuid}/decline) and the server notifies the nurse. If the server can't be reached, the doctor sees the error and the SOS keeps ringing.",
+        "Patients: two tabs. Doctors see My Patient and Critical; nurses see Admitted (their own patients) and Critical.",
+        "Chat: each file can be up to 8 MB (was 12 MB). Bigger files are refused by name.",
+        "Android: screenshots and screen recording are allowed again in every build, the live (prod) app included."
+      ]
+    },
+    {
+      "flavor": "staging",
+      "version": "1.0.0",
+      "build": 27,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-staging-1.0.0-b27-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-staging-1.0.0-b27-arm64-v8a.apk.enc",
+      "size": 68170620,
+      "commit": "71bbe3f",
+      "branch": "feature/sos-doctor-select-and-call-fixes",
+      "date": "2026-12-03T14:57:59.869Z",
+      "notes": [
+        "Send SOS: tapping Send SOS first opens a popup to choose the doctor (the patient's attending doctors). Right after picking, a box says \"You are about to send SOS to {doctor} from {nurse}\" with Cancel and Continue. Continue opens the SOS sheet with that doctor (Change picks another), and the sheet's Send SOS button sends straight away. If the doctor can't get it (for example, not logged in to the app), the sheet says so. A quick double tap can't close the box.",
+        "Doctor's SOS alert: the Decline button is now Cancel. After the doctor confirms, the app tells the server (POST /sos/{uuid}/decline) and the server notifies the nurse. If the server can't be reached, the doctor sees the error and the SOS keeps ringing.",
+        "Patients: two tabs. Doctors see My Patient and Critical; nurses see Admitted (their own patients) and Critical.",
+        "Chat: each file can be up to 8 MB (was 12 MB). Bigger files are refused by name.",
+        "Android: screenshots and screen recording are allowed again in every build, the live (prod) app included."
+      ]
+    },
+    {
+      "flavor": "prod",
+      "version": "1.0.0",
+      "build": 26,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-prod-1.0.0-b26-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-prod-1.0.0-b26-arm64-v8a.apk.enc",
+      "size": 68170592,
+      "commit": "093cf37",
+      "branch": "feature/sos-doctor-select-and-call-fixes",
+      "date": "2026-12-03T08:56:12.907Z",
+      "notes": [
+        "Send SOS: tapping Send SOS first opens a popup to choose the doctor (the patient's attending doctors). Right after picking, a box says \"You are about to send SOS to {doctor} from {nurse}\" with Cancel and Continue. Continue opens the SOS sheet with that doctor (Change picks another), and the sheet's Send SOS button sends straight away. If the doctor can't get it (for example, not logged in to the app), the sheet says so. A quick double tap can't close the box.",
+        "Doctor's SOS alert: the Decline button is now Cancel. After the doctor confirms, the app tells the server (POST /sos/{uuid}/decline) and the server notifies the nurse. If the server can't be reached, the doctor sees the error and the SOS keeps ringing.",
+        "Patients: two tabs. Doctors see My Patient and Critical; nurses see Admitted (their own patients) and Critical.",
+        "Chat: each file can be up to 8 MB (was 12 MB). Bigger files are refused by name.",
+        "Android, live (prod) app only: screenshots and screen recording are blocked, and screen sharing and the recent-apps preview show black. Dev and staging builds still allow screenshots for testing."
+      ]
+    },
+    {
+      "flavor": "staging",
+      "version": "1.0.0",
+      "build": 26,
+      "abi": "arm64-v8a",
+      "name": "MaitraClinic-staging-1.0.0-b26-arm64-v8a.apk",
+      "file": "apks/MaitraClinic-staging-1.0.0-b26-arm64-v8a.apk.enc",
+      "size": 68170620,
+      "commit": "093cf37",
+      "branch": "feature/sos-doctor-select-and-call-fixes",
+      "date": "2026-12-03T08:56:12.907Z",
+      "notes": [
+        "Send SOS: tapping Send SOS first opens a popup to choose the doctor (the patient's attending doctors). Right after picking, a box says \"You are about to send SOS to {doctor} from {nurse}\" with Cancel and Continue. Continue opens the SOS sheet with that doctor (Change picks another), and the sheet's Send SOS button sends straight away. If the doctor can't get it (for example, not logged in to the app), the sheet says so. A quick double tap can't close the box.",
+        "Doctor's SOS alert: the Decline button is now Cancel. After the doctor confirms, the app tells the server (POST /sos/{uuid}/decline) and the server notifies the nurse. If the server can't be reached, the doctor sees the error and the SOS keeps ringing.",
+        "Patients: two tabs. Doctors see My Patient and Critical; nurses see Admitted (their own patients) and Critical.",
+        "Chat: each file can be up to 8 MB (was 12 MB). Bigger files are refused by name.",
+        "Android, live (prod) app only: screenshots and screen recording are blocked, and screen sharing and the recent-apps preview show black. Dev and staging builds still allow screenshots for testing."
+      ]
+    }
+  ]
+}
